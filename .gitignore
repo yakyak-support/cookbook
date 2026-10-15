@@ -32,3 +32,6 @@ course/package-lock.json
 
 # local parking lot for files pending deletion (never commit)
 integrations/potentially_unused/
+
+# Claude Code local config/skills — never commit (contained credentials)
+.claude/
